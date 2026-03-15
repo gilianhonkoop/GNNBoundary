@@ -6,8 +6,6 @@
     Boundaries
 </h1>
 
-<sup>1</sup>[University of Amsterdam](), &nbsp;
-
 Under review as submission to TMLR
 
 </div>
